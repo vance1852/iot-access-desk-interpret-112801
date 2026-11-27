@@ -1,0 +1,56 @@
+{
+  "devices": {
+    "front": {
+      "zone": "hall",
+      "audience": [
+        "public"
+      ]
+    },
+    "F1": {
+      "zone": "hall",
+      "audience": [
+        "A11"
+      ]
+    },
+    "B1": {
+      "zone": "booth",
+      "audience": [
+        "A11",
+        "A12"
+      ]
+    },
+    "B2": {
+      "zone": "booth",
+      "audience": [
+        "A12"
+      ]
+    }
+  },
+  "sessions": {
+    "X1": {
+      "resident": "A11",
+      "critical": [
+        2,
+        3
+      ],
+      "needs_interpreter": true
+    },
+    "X2": {
+      "resident": "A12",
+      "critical": [
+        1
+      ],
+      "needs_interpreter": true
+    }
+  },
+  "interpreter": [
+    "I2",
+    "I3"
+  ],
+  "device_channels": [
+    "desk",
+    "interpreter",
+    "resident",
+    "screen"
+  ]
+}
